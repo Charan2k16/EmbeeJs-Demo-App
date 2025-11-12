@@ -4,10 +4,10 @@ A simple and beautiful todo application built with Ember.js featuring add and de
 
 ## Features
 
-- ✅ Add new todos
-- 🗑️ Delete todos
-- 🎨 Modern, responsive design
-- 📱 Mobile-friendly interface
+- Add new todos
+- Delete todos
+- Modern, responsive design
+- Mobile-friendly interface
 
 ## Getting Started
 
