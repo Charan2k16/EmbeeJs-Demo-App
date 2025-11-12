@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="A simple todo app built with Ember.js">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember Todo App</title>
+  {{content-for "head"}}
+  <link integrity="" rel="stylesheet" href="{{rootURL}}assets/vendor.css">
+  <link integrity="" rel="stylesheet" href="{{rootURL}}assets/ember-todo-app.css">
+  {{content-for "head-footer"}}
+</head>
+<body>
+  {{content-for "body"}}
+  <script src="{{rootURL}}assets/vendor.js"></script>
+  <script>
+    // Polyfill requirejs for compatibility with ember-resolver
+    if (typeof require !== 'undefined' && typeof requirejs === 'undefined') {
+      window.requirejs = require;
+      if (require._eak_seen) {
+        requirejs._eak_seen = require._eak_seen;
+      }
+      if (require.entries) {
+        requirejs.entries = require.entries;
+      }
+    }
+  </script>
+  <script src="{{rootURL}}assets/ember-todo-app.js"></script>
+  {{content-for "body-footer"}}
+</body>
+</html>
+

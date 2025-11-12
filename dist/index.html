@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="A simple todo app built with Ember.js">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember Todo App</title>
+  <meta name="ember-todo-app/config/environment" content="%7B%22modulePrefix%22%3A%22ember-todo-app%22%2C%22environment%22%3A%22development%22%2C%22rootURL%22%3A%22%2F%22%2C%22locationType%22%3A%22history%22%2C%22EmberENV%22%3A%7B%22FEATURES%22%3A%7B%7D%2C%22EXTEND_PROTOTYPES%22%3A%7B%22Date%22%3Afalse%2C%22Array%22%3Afalse%7D%7D%2C%22APP%22%3A%7B%7D%7D" />
+  <link integrity="" rel="stylesheet" href="/assets/vendor.css">
+  <link integrity="" rel="stylesheet" href="/assets/ember-todo-app.css">
+  
+</head>
+<body>
+  
+  <script src="/assets/vendor.js"></script>
+  <script>
+    // Polyfill requirejs for compatibility with ember-resolver
+    if (typeof require !== 'undefined' && typeof requirejs === 'undefined') {
+      window.requirejs = require;
+      if (require._eak_seen) {
+        requirejs._eak_seen = require._eak_seen;
+      }
+      if (require.entries) {
+        requirejs.entries = require.entries;
+      }
+    }
+  </script>
+  <script src="/assets/ember-todo-app.js"></script>
+  
+</body>
+</html>
+

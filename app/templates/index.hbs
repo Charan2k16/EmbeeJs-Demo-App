@@ -1,0 +1,45 @@
+<div class="todo-container">
+  <div class="todo-input-section">
+    <form {{on "submit" this.addTodo}} class="todo-form">
+      <input
+        type="text"
+        placeholder="What needs to be done?"
+        value={{this.newTodoText}}
+        {{on "input" this.updateTodoText}}
+        class="todo-input"
+        autofocus
+      />
+      <button type="submit" class="add-button" disabled={{if this.newTodoText false true}}>
+        Add Todo
+      </button>
+    </form>
+  </div>
+
+  <div class="todo-list-section">
+    {{#if this.todos.length}}
+      <ul class="todo-list">
+        {{#each this.todos as |todo index|}}
+          <li class="todo-item">
+            <span class="todo-text">{{todo.text}}</span>
+            <button 
+              type="button"
+              {{on "click" (fn this.deleteTodo index)}}
+              class="delete-button"
+              aria-label="Delete todo"
+            >
+              ✕
+            </button>
+          </li>
+        {{/each}}
+      </ul>
+      <div class="todo-stats">
+        <span>{{this.todos.length}} {{this.itemText}}</span>
+      </div>
+    {{else}}
+      <div class="empty-state">
+        <p class="empty-message">No todos yet. Add one above to get started!</p>
+      </div>
+    {{/if}}
+  </div>
+</div>
+
